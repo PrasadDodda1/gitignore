@@ -1,3 +1,4 @@
 Learning Git commands.
 Practicing Git add, commit, push and pull.
 This is my second file.
+I am learning Git Pull from GitHub to my local machine.
